@@ -1,5 +1,11 @@
 # Release Notes — LiveFleet Studio
 
+## v1.9.58 — 2026-12-22
+- **Interactive Walkthrough & Class Setup Wizard:** Guided onboarding tour and automatic bike-brand + studio FTP setup wizard.
+- **QR Rider Check-In:** Riders can scan a QR code on the studio display (Wi-Fi or Cloud) to add their name, bike number, and FTP directly to their tile.
+- **Energym RE:GEN Support:** Added Bluetooth FTMS support and circular zone-ring console tiles for Energym RE:GEN bikes.
+- **Streamlined Settings:** Unified **Tiles & Power Zones** hub and dedicated **Rider Check-in** settings entry.
+
 ## v1.9.43 — 2026-12-15
 - **Unified Gold & Black Cyclist Brand Identity:** Updated the app launcher icon, notification icon, and in-app brand badges to the circular Amber-Gold & Black Cyclist emblem.
 - **Public Support & Privacy Portal:** Added a public web Privacy Policy, Terms of Use, and Privacy & Support inquiry form.
